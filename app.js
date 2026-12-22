@@ -31,8 +31,8 @@
   // keep its own styling. `opts.branch` (string or function) fills [BRANCH].
   window.initBookingForm = function (container, opts) {
     opts = opts || {};
-    var fieldClass = opts.fieldClass || 'booking-field';
-    var buttonClass = opts.buttonClass || 'whatsapp-btn';
+    var fieldClass = opts.fieldClass || 'field';
+    var buttonClass = opts.buttonClass || 'btn btn-primary btn-lg';
     var wa = siteConfig.contact.whatsapp;
     var inputs = [];
     var dateInputs = [];
@@ -92,7 +92,7 @@
   // Click-to-enlarge lightbox for the photo gallery. Falls back to plain
   // image links when JS is unavailable.
   function initLightbox() {
-    var links = Array.prototype.slice.call(document.querySelectorAll('.gallery-grid a, .view-figure a'));
+    var links = Array.prototype.slice.call(document.querySelectorAll('.photo-strip a, .view-figure a'));
     if (!links.length) return;
 
     var current = 0;
@@ -148,11 +148,34 @@
     });
   }
 
+  // Prev/next buttons for the horizontally scrolling photo strip (desktop).
+  function initPhotoStrip() {
+    var strip = document.querySelector('.photo-strip');
+    if (!strip) return;
+    document.querySelectorAll('[data-strip]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var dir = btn.getAttribute('data-strip') === 'next' ? 1 : -1;
+        strip.scrollBy({ left: dir * strip.clientWidth * 0.8, behavior: 'smooth' });
+      });
+    });
+  }
+
+  // Hairline under the sticky header once the page is scrolled.
+  function initHeader() {
+    var header = document.querySelector('.site-header');
+    if (!header) return;
+    function update() { header.classList.toggle('scrolled', window.scrollY > 8); }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     var bookingForm = document.getElementById('booking-form');
     if (bookingForm) initBookingForm(bookingForm);
 
     initLightbox();
+    initPhotoStrip();
+    initHeader();
 
     var year = document.getElementById('footer-year');
     if (year) year.textContent = new Date().getFullYear();

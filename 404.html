@@ -6,75 +6,45 @@
     <meta name="robots" content="noindex, follow">
     <title>Page Not Found - DocNest Study Room</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: #fff;
-            padding: 24px;
-        }
-
-        .error-card {
-            text-align: center;
-            max-width: 480px;
-        }
-
-        .error-code {
-            font-size: 6rem;
-            font-weight: 800;
-            line-height: 1;
-            letter-spacing: -2px;
-            opacity: 0.95;
-        }
-
-        .error-card h1 {
-            font-size: 1.6rem;
-            margin: 12px 0 10px;
-        }
-
-        .error-card p {
-            font-size: 1rem;
-            opacity: 0.9;
-            line-height: 1.7;
-            margin-bottom: 28px;
-        }
-
-        .home-btn {
-            display: inline-block;
-            background: #fff;
-            color: #5a3d8a;
-            text-decoration: none;
-            font-weight: 600;
-            padding: 12px 30px;
-            border-radius: 8px;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .home-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        .error-footer {
-            margin-top: 36px;
-            font-size: 0.85rem;
-            opacity: 0.7;
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500&display=swap">
+    <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-    <div class="error-card">
+    <header class="site-header" id="top">
+        <div class="wrap header-inner">
+            <a href="/" class="brand" aria-label="DocNest home">
+                <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C2603F"/><path d="M16 11c-2.8-1.9-6.6-2.3-10-1.8v12.6c3.4-.5 7.2-.1 10 1.8 2.8-1.9 6.6-2.3 10-1.8V9.2c-3.4-.5-7.2-.1-10 1.8z" fill="#FAF9F5"/><path d="M16 11v12.6" stroke="#C2603F" stroke-width="1.4" stroke-linecap="round"/></svg>
+                DocNest
+            </a>
+            <nav class="header-nav" aria-label="Main">
+                <a class="nav-link" href="east-fort.html">East Fort</a>
+                <a class="nav-link" href="metro.html">Metro Terminal</a>
+                <a class="nav-link" href="booking.html">How to book</a>
+                <a class="btn btn-primary btn-sm" href="booking.html">Book a seat</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="error-page">
         <div class="error-code">404</div>
         <h1>This page took a study break</h1>
         <p>The page you are looking for does not exist or may have moved. Let's get you back on track.</p>
-        <a href="/" class="home-btn">&#8592; Back to DocNest</a>
-        <div class="error-footer">DocNest Study Room, Thripunithura, Ernakulam</div>
-    </div>
+        <div><a href="/" class="btn btn-primary btn-lg">Back to DocNest</a></div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <span>&copy; <span id="footer-year">2026</span> DocNest Study Room, Thripunithura, Ernakulam</span>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="/">Home</a>
+                <a href="east-fort.html">East Fort</a>
+                <a href="metro.html">Metro Terminal</a>
+                <a href="booking.html">How to book</a>
+                <a href="terms.html">Terms &amp; Conditions</a>
+            </nav>
+        </div>
+    </footer>
 </body>
 </html>

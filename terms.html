@@ -7,183 +7,36 @@
     <title>Terms & Conditions - DocNest Study Room</title>
     <link rel="canonical" href="https://docnest.co.in/terms.html">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500&display=swap">
     <link rel="stylesheet" href="styles.css">
-    <style>
-        .terms-page {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 40px 20px 60px;
-        }
-
-        .terms-header {
-            text-align: center;
-            margin-bottom: 48px;
-        }
-
-        .terms-header h1 {
-            font-size: 2.25rem;
-            color: #1a202c;
-            margin-bottom: 12px;
-        }
-
-        .terms-header .last-updated {
-            color: #718096;
-            font-size: 0.9rem;
-        }
-
-        .terms-intro {
-            background: #ebf8ff;
-            border-left: 4px solid #3182ce;
-            border-radius: 0 8px 8px 0;
-            padding: 16px 20px;
-            margin-bottom: 40px;
-            color: #2c5282;
-            font-size: 0.95rem;
-            line-height: 1.7;
-        }
-
-        .terms-section {
-            background: white;
-            border: 1px solid #e2e8f0;
-            border-radius: 12px;
-            padding: 28px 32px;
-            margin-bottom: 20px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
-        }
-
-        .terms-section h2 {
-            font-size: 1.2rem;
-            color: #2b6cb0;
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .terms-section h2 .section-number {
-            background: #ebf8ff;
-            color: #2b6cb0;
-            font-size: 0.8rem;
-            font-weight: 700;
-            padding: 2px 8px;
-            border-radius: 12px;
-            flex-shrink: 0;
-        }
-
-        .terms-section p {
-            color: #4a5568;
-            line-height: 1.75;
-            margin-bottom: 10px;
-            font-size: 0.95rem;
-        }
-
-        .terms-section p:last-child {
-            margin-bottom: 0;
-        }
-
-        .terms-section ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .terms-section ul li {
-            padding: 6px 0;
-            color: #4a5568;
-            font-size: 0.95rem;
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            line-height: 1.6;
-        }
-
-        .terms-section ul li::before {
-            content: "•";
-            color: #3182ce;
-            font-weight: 700;
-            flex-shrink: 0;
-            margin-top: 1px;
-        }
-
-        .terms-contact-box {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 32px;
-            border-radius: 12px;
-            text-align: center;
-            margin-top: 40px;
-        }
-
-        .terms-contact-box h2 {
-            font-size: 1.4rem;
-            margin-bottom: 10px;
-        }
-
-        .terms-contact-box p {
-            opacity: 0.9;
-            margin-bottom: 20px;
-            font-size: 0.95rem;
-        }
-
-        .terms-contact-box a {
-            color: white;
-            text-decoration: none;
-            background: rgba(255,255,255,0.2);
-            padding: 10px 22px;
-            border-radius: 8px;
-            font-weight: 600;
-            display: inline-block;
-            transition: background 0.2s;
-        }
-
-        .terms-contact-box a:hover {
-            background: rgba(255,255,255,0.3);
-        }
-
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            color: #3182ce;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            margin-bottom: 32px;
-        }
-
-        .back-link:hover {
-            text-decoration: underline;
-        }
-
-        .site-footer {
-            text-align: center;
-            padding: 24px 0 0;
-            color: #a0aec0;
-            font-size: 0.85rem;
-            border-top: 1px solid #e2e8f0;
-            margin-top: 48px;
-        }
-
-        .site-footer a {
-            color: #718096;
-            text-decoration: none;
-        }
-
-        .site-footer a:hover {
-            text-decoration: underline;
-        }
-    </style>
 </head>
 <body>
-    <div class="terms-page">
-        <a href="index.html" class="back-link">&#8592; Back to DocNest</a>
+    <header class="site-header" id="top">
+        <div class="wrap header-inner">
+            <a href="index.html" class="brand" aria-label="DocNest home">
+                <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C2603F"/><path d="M16 11c-2.8-1.9-6.6-2.3-10-1.8v12.6c3.4-.5 7.2-.1 10 1.8 2.8-1.9 6.6-2.3 10-1.8V9.2c-3.4-.5-7.2-.1-10 1.8z" fill="#FAF9F5"/><path d="M16 11v12.6" stroke="#C2603F" stroke-width="1.4" stroke-linecap="round"/></svg>
+                DocNest
+            </a>
+            <nav class="header-nav" aria-label="Main">
+                <a class="nav-link" href="east-fort.html">East Fort</a>
+                <a class="nav-link" href="metro.html">Metro Terminal</a>
+                <a class="nav-link" href="booking.html">How to book</a>
+                <a class="btn btn-primary btn-sm" href="booking.html">Book a seat</a>
+            </nav>
+        </div>
+    </header>
 
-        <div class="terms-header">
+    <main class="wrap narrow doc">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">DocNest</a> <span aria-hidden="true">/</span> <span>Terms &amp; Conditions</span></nav>
+
+        <div class="doc-header">
             <h1>Terms &amp; Conditions</h1>
             <p class="last-updated">Last updated: July 2026</p>
         </div>
 
-        <div class="terms-intro">
+        <div class="callout terms-intro">
             By accessing or using the study room facilities at DocNest, you agree to be bound by these Terms &amp; Conditions. Please read them carefully before booking or entering the premises. These terms apply to all members, daily pass holders, and visitors.
         </div>
 
@@ -311,10 +164,20 @@
             <p>Reach out to us on WhatsApp or give us a call — we're happy to clarify anything.</p>
             <a href="https://wa.me/917994247237" target="_blank">💬 Chat on WhatsApp</a>
         </div>
+</main>
 
-        <footer class="site-footer">
-            <p>&copy; 2026 DocNest Study Room, Thripunithura, Ernakulam &nbsp;|&nbsp; <a href="index.html">Home</a></p>
-        </footer>
-    </div>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <span>&copy; <span id="footer-year">2026</span> DocNest Study Room, Thripunithura, Ernakulam</span>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="index.html">Home</a>
+                <a href="east-fort.html">East Fort</a>
+                <a href="metro.html">Metro Terminal</a>
+                <a href="booking.html">How to book</a>
+                <a href="terms.html">Terms &amp; Conditions</a>
+            </nav>
+        </div>
+    </footer>
+    <script src="app.js"></script>
 </body>
 </html>

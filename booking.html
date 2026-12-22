@@ -7,323 +7,53 @@
     <meta name="robots" content="noindex, follow">
     <title>How to Book Your Seat - DocNest Study Room</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500&display=swap">
     <link rel="stylesheet" href="styles.css">
-    <style>
-        .booking-page {
-            max-width: 760px;
-            margin: 0 auto;
-            padding: 40px 20px 60px;
-        }
-
-        .booking-header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .booking-header h1 {
-            font-size: 2.25rem;
-            color: #1a202c;
-            margin-bottom: 12px;
-        }
-
-        .booking-header p {
-            color: #718096;
-            font-size: 0.95rem;
-        }
-
-        .booking-intro {
-            background: #ebf8ff;
-            border-left: 4px solid #3182ce;
-            border-radius: 0 8px 8px 0;
-            padding: 16px 20px;
-            margin-bottom: 36px;
-            color: #2c5282;
-            font-size: 0.95rem;
-            line-height: 1.7;
-        }
-
-        .step {
-            background: white;
-            border: 1px solid #e2e8f0;
-            border-radius: 12px;
-            padding: 24px 28px;
-            margin-bottom: 18px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
-        }
-
-        .step-head {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-        }
-
-        .step-num {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            width: 34px;
-            height: 34px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            font-size: 1rem;
-            flex-shrink: 0;
-        }
-
-        .step-head h2 {
-            font-size: 1.15rem;
-            color: #2b6cb0;
-            margin: 0;
-        }
-
-        .step p {
-            color: #4a5568;
-            line-height: 1.75;
-            font-size: 0.95rem;
-            margin: 0 0 10px;
-        }
-
-        .step p:last-child {
-            margin-bottom: 0;
-        }
-
-        .plan-toggle {
-            display: inline-flex;
-            background: #edf2f7;
-            border-radius: 10px;
-            padding: 4px;
-            margin: 14px 0 4px;
-            gap: 4px;
-        }
-
-        .plan-option {
-            border: none;
-            background: transparent;
-            color: #4a5568;
-            font-family: inherit;
-            font-size: 0.9rem;
-            font-weight: 600;
-            padding: 8px 22px;
-            border-radius: 7px;
-            cursor: pointer;
-        }
-
-        .plan-option.active {
-            background: white;
-            color: #2b6cb0;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
-        }
-
-        .fee-box {
-            background: #f7fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 14px 0;
-        }
-
-        .fee-row {
-            display: flex;
-            justify-content: space-between;
-            padding: 6px 0;
-            color: #4a5568;
-            font-size: 0.95rem;
-        }
-
-        .fee-row.total {
-            border-top: 1px solid #e2e8f0;
-            margin-top: 6px;
-            padding-top: 10px;
-            font-weight: 700;
-            color: #1a202c;
-            font-size: 1.05rem;
-        }
-
-        .fee-note {
-            color: #718096;
-            font-size: 0.85rem;
-        }
-
-        .qr-wrap {
-            text-align: center;
-            margin: 18px 0 6px;
-        }
-
-        .qr-wrap img {
-            max-width: 280px;
-            width: 100%;
-            border: 1px solid #e2e8f0;
-            border-radius: 12px;
-        }
-
-        .upi-id {
-            display: inline-block;
-            margin-top: 10px;
-            background: #edf2f7;
-            color: #2d3748;
-            font-family: monospace;
-            font-size: 0.95rem;
-            padding: 6px 14px;
-            border-radius: 6px;
-        }
-
-        .form-link {
-            display: inline-block;
-            margin-top: 6px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            text-decoration: none;
-            padding: 10px 22px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.95rem;
-        }
-
-        .form-link:hover {
-            opacity: 0.92;
-        }
-
-        .doc-list {
-            list-style: none;
-            padding: 0;
-            margin: 8px 0 0;
-        }
-
-        .doc-list li {
-            padding: 6px 0;
-            color: #4a5568;
-            font-size: 0.95rem;
-            display: flex;
-            gap: 10px;
-        }
-
-        .doc-list li::before {
-            content: "\2713";
-            color: #38a169;
-            font-weight: 700;
-            flex-shrink: 0;
-        }
-
-        .book-form {
-            margin-top: 14px;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            max-width: 360px;
-        }
-
-        .book-field {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .book-field span {
-            font-size: 0.85rem;
-            color: #4a5568;
-            font-weight: 500;
-        }
-
-        .book-field input {
-            padding: 10px 12px;
-            border: 1px solid #cbd5e0;
-            border-radius: 8px;
-            font-size: 0.95rem;
-            font-family: inherit;
-        }
-
-        .book-submit {
-            align-self: flex-start;
-            background: #25D366;
-            color: white;
-            border: none;
-            font-weight: 600;
-            padding: 12px 26px;
-            border-radius: 8px;
-            font-size: 0.95rem;
-            cursor: pointer;
-        }
-
-        .book-submit:hover {
-            background: #20ba5a;
-        }
-
-        .terms-callout {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 28px;
-            border-radius: 12px;
-            text-align: center;
-            margin-top: 36px;
-        }
-
-        .terms-callout h2 {
-            font-size: 1.3rem;
-            margin-bottom: 8px;
-        }
-
-        .terms-callout p {
-            opacity: 0.9;
-            margin-bottom: 18px;
-            font-size: 0.95rem;
-        }
-
-        .terms-callout a {
-            color: white;
-            text-decoration: none;
-            background: rgba(255,255,255,0.2);
-            padding: 10px 22px;
-            border-radius: 8px;
-            font-weight: 600;
-            display: inline-block;
-        }
-
-        .terms-callout a:hover {
-            background: rgba(255,255,255,0.3);
-        }
-
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            color: #3182ce;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            margin-bottom: 28px;
-        }
-
-        .back-link:hover {
-            text-decoration: underline;
-        }
-
-        .site-footer {
-            text-align: center;
-            padding: 24px 0 0;
-            color: #a0aec0;
-            font-size: 0.85rem;
-            border-top: 1px solid #e2e8f0;
-            margin-top: 44px;
-        }
-
-        .site-footer a {
-            color: #718096;
-            text-decoration: none;
-        }
-    </style>
 </head>
 <body>
-    <div class="booking-page">
-        <a href="index.html" class="back-link">&#8592; Back to DocNest</a>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.4-4.4A8.5 8.5 0 1 1 20.5 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21 16.4v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 3.7 2 2 0 0 1 3.1 1.5h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L7.1 9.4a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-quiet" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m22 9-6 6M16 9l6 6"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2M4 10.5l2.6-1.6-.2-3.5M20 13.5l-2.6 1.6.2 3.5M4 13.5l2.6 1.6-.2 3.5M20 10.5l-2.6-1.6.2-3.5"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.6a11 11 0 0 1 14 0M1.5 9a16 16 0 0 1 21 0M8.5 16.1a6 6 0 0 1 7 0"/><path d="M12 20h.01"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0V7zM12 17v5"/></symbol>
+  <symbol id="i-chair" viewBox="0 0 24 24"><path d="M7 11V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v6"/><path d="M5 11h14v4H5zM7 15v6M17 15v6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10h14M8.5 21l1.5-4M15.5 21 14 17M9 13.5h.01M15 13.5h.01"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="m3 11 18-8-8 18-2-8-8-2z"/></symbol>
+</svg>
 
-        <div class="booking-header">
+    <header class="site-header" id="top">
+        <div class="wrap header-inner">
+            <a href="index.html" class="brand" aria-label="DocNest home">
+                <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C2603F"/><path d="M16 11c-2.8-1.9-6.6-2.3-10-1.8v12.6c3.4-.5 7.2-.1 10 1.8 2.8-1.9 6.6-2.3 10-1.8V9.2c-3.4-.5-7.2-.1-10 1.8z" fill="#FAF9F5"/><path d="M16 11v12.6" stroke="#C2603F" stroke-width="1.4" stroke-linecap="round"/></svg>
+                DocNest
+            </a>
+            <nav class="header-nav" aria-label="Main">
+                <a class="nav-link" href="east-fort.html">East Fort</a>
+                <a class="nav-link" href="metro.html">Metro Terminal</a>
+                <a class="nav-link" href="booking.html">How to book</a>
+                <a class="btn btn-primary btn-sm" href="booking.html">Book a seat</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap narrow doc">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">DocNest</a> <span aria-hidden="true">/</span> <span>How to book</span></nav>
+
+        <div class="doc-header">
             <h1>How to Book Your Seat</h1>
             <p>Five simple steps to get started at DocNest Study Room</p>
         </div>
 
-        <div class="booking-intro">
+        <div class="callout">
             Found a vacancy and ready to join? Follow the steps below. The whole process happens over WhatsApp and takes just a few minutes.
         </div>
 
@@ -335,12 +65,12 @@
             </div>
             <p>Pick the branch you'd like to join, fill in the details below, and we'll open WhatsApp with your booking request ready to send. We'll reply letting you know if there is a vacancy.</p>
 
-            <div class="plan-toggle" id="branch-toggle">
-                <button type="button" class="plan-option active" data-branch="east-fort">East Fort</button>
+            <div class="plan-toggle branch-toggle" id="branch-toggle">
+                <button type="button" class="plan-option active" data-branch="east-fort">East Fort <span class="alt-name">(Kizhakkekotta)</span></button>
                 <button type="button" class="plan-option" data-branch="metro">Metro Terminal</button>
             </div>
 
-            <div class="book-form" id="book-form" data-branch="DocNest East Fort, Thripunithura"></div>
+            <div class="book-form" id="book-form" data-branch="DocNest East Fort (Kizhakkekotta), Thripunithura"></div>
         </div>
 
         <!-- Step 2 -->
@@ -402,27 +132,33 @@
                 <h2>Submit the Google Form with your details</h2>
             </div>
             <p>Finally, complete your registration by filling out our short Google Form. Please keep a soft copy of your Aadhaar card ready (both front and back, with address and photo clearly visible) to upload.</p>
-            <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSddi6qmm3MkkDwNG4QQtnm97MszMIDD9_BnblXJJGi8S2XplA/viewform" target="_blank" rel="noopener" class="form-link">Open the registration form &#8594;</a></p>
+            <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSddi6qmm3MkkDwNG4QQtnm97MszMIDD9_BnblXJJGi8S2XplA/viewform" target="_blank" rel="noopener" class="btn btn-secondary">Open the registration form &#8594;</a></p>
         </div>
 
-        <div class="terms-callout">
+        <div class="callout callout-end">
             <h2>Before you book</h2>
             <p>Please read our Terms &amp; Conditions of usage. Booking a seat means you agree to them.</p>
             <a href="terms.html">Read Terms &amp; Conditions</a>
         </div>
+</main>
 
-        <footer class="site-footer">
-            <p>&copy; <span id="footer-year">2026</span> DocNest Study Room, Thripunithura, Ernakulam &nbsp;|&nbsp; <a href="index.html">Home</a></p>
-        </footer>
-    </div>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <span>&copy; <span id="footer-year">2026</span> DocNest Study Room, Thripunithura, Ernakulam</span>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="index.html">Home</a>
+                <a href="east-fort.html">East Fort</a>
+                <a href="metro.html">Metro Terminal</a>
+                <a href="booking.html">How to book</a>
+                <a href="terms.html">Terms &amp; Conditions</a>
+            </nav>
+        </div>
+    </footer>
 
     <script src="config.js"></script>
     <script src="app.js"></script>
     <script>
-        initBookingForm(document.getElementById('book-form'), {
-            fieldClass: 'book-field',
-            buttonClass: 'book-submit'
-        });
+        initBookingForm(document.getElementById('book-form'));
 
         // Branch + plan selector. Fees come from siteConfig (config.js) so
         // pricing lives in one place. The chosen branch also updates the

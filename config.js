@@ -13,7 +13,7 @@ const siteConfig = {
       // or the container's data-branch attribute). Defaults to a generic
       // phrase when no branch is supplied.
       text: "Hello! I'm interested in [BRANCH] and preparing for [EXAM NAME]. I'm looking for a study space from [START DATE] to [END DATE]. Could you please share seat availability?",
-      display: "💬 Send Booking Request",
+      display: "Send request on WhatsApp",
       fields: [
         { placeholder: "[EXAM NAME]", label: "Exam you're preparing for", inputType: "text", required: true },
         { placeholder: "[START DATE]", label: "Start date", inputType: "date", required: true },
@@ -31,9 +31,9 @@ const siteConfig = {
 
   branches: {
     "east-fort": {
-      name: "East Fort",
+      name: "East Fort (Kizhakkekotta)",
       // Used to fill [BRANCH] in the WhatsApp message.
-      whatsappLabel: "DocNest East Fort, Thripunithura",
+      whatsappLabel: "DocNest East Fort (Kizhakkekotta), Thripunithura",
       status: "open",
       monthly: 1500,
       daily: 150,
