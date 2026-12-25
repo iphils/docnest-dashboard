@@ -1,0 +1,3 @@
+# Files listed here stay in the repository but are not published by GitHub Pages.
+exclude:
+  - experiments/

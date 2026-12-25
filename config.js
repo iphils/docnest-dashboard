@@ -12,10 +12,10 @@ const siteConfig = {
       // [BRANCH] is filled in per page (see initBookingForm's `branch` option
       // or the container's data-branch attribute). Defaults to a generic
       // phrase when no branch is supplied.
-      text: "Hello! I'm interested in [BRANCH] and preparing for [EXAM NAME]. I'm looking for a study space from [START DATE] to [END DATE]. Could you please share seat availability?",
+      text: "Hello! I'm interested in [BRANCH]. I'm studying for [EXAM NAME]. I'm looking for a study space from [START DATE] to [END DATE]. Could you please share seat availability?",
       display: "Send request on WhatsApp",
       fields: [
-        { placeholder: "[EXAM NAME]", label: "Exam you're preparing for", inputType: "text", required: true },
+        { placeholder: "[EXAM NAME]", label: "Exam or what you're studying", inputType: "text", required: true },
         { placeholder: "[START DATE]", label: "Start date", inputType: "date", required: true },
         { placeholder: "[END DATE]", label: "End date", inputType: "date", required: true }
       ]
@@ -23,7 +23,8 @@ const siteConfig = {
     phone: {
       number: "+917994247237",
       display: "+91 79942 47237"
-    }
+    },
+    email: "docnest.study@gmail.com"
   },
 
   // Refundable caution deposit is the same at every branch.
@@ -38,20 +39,20 @@ const siteConfig = {
       monthly: 1500,
       daily: 150,
       address: {
-        line1: "1st Floor, 25th Hour Clinic",
-        full: "1st Floor, 25th Hour Clinic, Main Road, Thripunithura, Ernakulam, Kerala 682301"
+        line1: "1st Floor, Main Road",
+        full: "1st Floor, Main Road, Thripunithura, Ernakulam, Kerala 682301"
       }
     },
     "metro": {
       name: "Metro Terminal",
-      whatsappLabel: "DocNest Metro Terminal, beside Thripunithura Terminal Metro Station",
+      whatsappLabel: "DocNest Metro Terminal, near Thripunithura Terminal Metro Station",
       status: "open",
       monthly: 2000,
       daily: 200,
       address: {
-        line1: "Beside Thripunithura Terminal Metro Station",
+        line1: "About 100 m from Thripunithura Terminal Metro Station",
         // Pillar number kept here for the on-site/footer address only.
-        full: "Beside Thripunithura Terminal Metro Station, Pillar No. 1064, Thripunithura, Ernakulam, Kerala"
+        full: "About 100 m from Thripunithura Terminal Metro Station, Pillar No. 1064, Thripunithura, Ernakulam, Kerala 682301"
       }
     }
   }
