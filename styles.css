@@ -454,11 +454,10 @@ h1, h2, h3 {
 .amenities .icon { color: var(--accent); }
 
 @media (min-width: 720px) {
-    .amenities { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .amenities { grid-template-columns: repeat(4, 1fr); gap: 12px; }
 }
 
 @media (min-width: 1024px) {
-    .amenities { grid-template-columns: repeat(6, 1fr); }
     .amenities li { flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px; }
 }
 
